@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TastySpot Cafe</title>
+    <meta
+      name="description"
+      content="TastySpot Cafe serves fresh coffee, warm pastries, and cozy comfort bites in a bright neighborhood cafe setting."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell" id="top">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span>☕ TastySpot Cafe</span>
+          </div>
+          <a href="#menu" class="nav-link">Menu</a>
+        </nav>
+
+        <div class="hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow">Fresh brews • Cozy bites • Daily comfort</p>
+            <h1>TastySpot Cafe, served with heart</h1>
+            <p class="lead">
+              Step into a warm cafe atmosphere for handcrafted coffee, flaky pastries, and comforting treats made for slow mornings.
+            </p>
+            <div class="hero-actions">
+              <a href="#menu" class="btn btn-primary" id="orderBtn">Order Now</a>
+              <a href="https://www.instagram.com/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Follow on Instagram</a>
+            </div>
+            
+          </div>
+
+          
+        </div>
+      </header>
+
+      <main>
+        <section class="intro-strip">
+          <div>
+            <h2>Why guests love us</h2>
+            <p>Freshly brewed coffee, cozy corners, and warm service designed for slow mornings and easy afternoons.</p>
+          </div>
+          <div class="pill-list">
+            <span>Freshly brewed</span>
+            <span>Comfort on repeat</span>
+            <span>Made daily</span>
+          </div>
+        </section>
+
+        <section class="feature-section">
+          <div class="section-heading">
+            <p class="eyebrow">Cafe favorites</p>
+            <h2>Freshly baked, beautifully served</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3>Nadia's Cake Box</h3>
+              <p>Soft sponges, buttercream swirls, and celebration cakes made fresh at home.</p>
+              <span>From PKR 950</span>
+            </article>
+            <article class="feature-card">
+              <h3>Hina's Cookie Jar</h3>
+              <p>Chewy cookies with chocolate chips, cardamom, and a cozy homemade touch.</p>
+              <span>From PKR 600</span>
+            </article>
+            <article class="feature-card">
+              <h3>Amna's Savory Box</h3>
+              <p>Mini samosas, pakoras, and snack packs for family gatherings and tea time.</p>
+              <span>From PKR 700</span>
+            </article>
+          </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+          <div class="section-heading">
+            <p class="eyebrow">Menu</p>
+            <h2>Choose your comfort</h2>
+          </div>
+
+          <div class="menu-category">
+            <h3>Sweet bites</h3>
+            <div class="menu-grid">
+              <article class="menu-item">
+                <div>
+                  <h4>Spicy Chicken Samosa</h4>
+                  <p>Crunchy pastry packed with zesty chicken and herbs.</p>
+                </div>
+                <div class="menu-item-footer">
+                  <span>PKR 280</span>
+                  <button class="add-btn" data-name="Spicy Chicken Samosa" data-price="280">Add to Cart</button>
+                </div>
+              </article>
+              <article class="menu-item">
+                <div>
+                  <h4>Chocolate Brownie</h4>
+                  <p>Rich, fudgy brownie with a gooey center and cocoa aroma.</p>
+                </div>
+                <div class="menu-item-footer">
+                  <span>PKR 420</span>
+                  <button class="add-btn" data-name="Chocolate Brownie" data-price="420">Add to Cart</button>
+                </div>
+              </article>
+              <article class="menu-item">
+                <div>
+                  <h4>Mini Fruit Cup</h4>
+                  <p>Fresh fruit with a sprinkle of mint and a sweet yogurt drizzle.</p>
+                </div>
+                <div class="menu-item-footer">
+                  <span>PKR 260</span>
+                  <button class="add-btn" data-name="Mini Fruit Cup" data-price="260">Add to Cart</button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-category">
+            <h3>Drinks</h3>
+            <div class="menu-grid">
+              <article class="menu-item">
+                <div>
+                  <h4>Cappuccino</h4>
+                  <p>Rich espresso with steamed milk and a delicate foam crown.</p>
+                </div>
+                <div class="menu-item-footer">
+                  <span>PKR 450</span>
+                  <button class="add-btn" data-name="Cappuccino" data-price="450">Add to Cart</button>
+                </div>
+              </article>
+              <article class="menu-item">
+                <div>
+                  <h4>Vanilla Latte</h4>
+                  <p>Smooth coffee kissed with vanilla bean sweetness.</p>
+                </div>
+                <div class="menu-item-footer">
+                  <span>PKR 500</span>
+                  <button class="add-btn" data-name="Vanilla Latte" data-price="500">Add to Cart</button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-category">
+            <h3>Bakery</h3>
+            <div class="menu-grid">
+              <article class="menu-item">
+                <div>
+                  <h4>Nutella Croissant</h4>
+                  <p>Flaky croissant filled with luscious Nutella and toasted hazelnut.</p>
+                </div>
+                <div class="menu-item-footer">
+                  <span>PKR 350</span>
+                  <button class="add-btn" data-name="Nutella Croissant" data-price="350">Add to Cart</button>
+                </div>
+              </article>
+              <article class="menu-item">
+                <div>
+                  <h4>Butter Brioche</h4>
+                  <p>Golden, soft brioche served warm with jam.</p>
+                </div>
+                <div class="menu-item-footer">
+                  <span>PKR 300</span>
+                  <button class="add-btn" data-name="Butter Brioche" data-price="300">Add to Cart</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <button class="cart-toggle" id="cartToggle" aria-label="Open cart">
+      Cart <span id="cartCount">0</span>
+    </button>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+      <div class="cart-head">
+        <h3>Your Order</h3>
+        <button id="closeCart">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-state">Your cart is still empty. Add a treat to begin.</p>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cartTotal">PKR 0</strong>
+        </div>
+        <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+      </div>
+    </aside>
+
+    <div class="modal-backdrop" id="locationModal" aria-hidden="true">
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="closeModal">✕</button>
+        <p class="eyebrow">Visit us</p>
+        <h3 id="modalTitle">TastySpot Cafe</h3>
+        <p>12 Rose Lane, Gulberg, Islamabad</p>
+        <div class="map-placeholder">Map preview coming soon</div>
+        <ul class="contact-list">
+          <li><strong>Hours:</strong> 8:00 AM - 10:00 PM</li>
+          <li><strong>Phone:</strong> +92 51 111 222 333</li>
+          <li><strong>Email:</strong> hello@tastyspotcafe.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div>
+          <h3>TastySpot Cafe</h3>
+          <p>Fresh brews, warm pastries, and cozy comfort bites.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#menu">Menu</a>
+          <a href="#top">Back to Top</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 TastySpot Cafe. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
